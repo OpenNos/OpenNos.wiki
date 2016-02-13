@@ -3,7 +3,7 @@
 ##Doing NosTale Emulation right!
 
 Contributions are followed by Coding Conventions
- -> http://www.dofactory.com/reference/csharp-coding-standards
+based on CodeMaid, follow general C# Conventions for naming purposes.
 
 
 Credits
