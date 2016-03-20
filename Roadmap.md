@@ -1,7 +1,15 @@
 ###Roadmap
+##L
+* Loginserver Architecture
+* Logging
+* Networking
+* DAO
+* Packet Factory / Management
+* Channel / Server Management
+
 ##W 1.0.1
-* AccountManagement
-* CharacterManagement
+* Account Management
+* Character Management
 * Keep Alive
 
 ##W 1.0.2
@@ -10,14 +18,20 @@
 * Grid-System (Blocking)
 
 ##W 1.0.3
-* Item
-* Inventory
-* Equipment
-* Shop
+* Item support
+* Inventory support
+* Equipment support
+* NPC support
+* Shop support
 
 ##W 1.0.4
 * Skill
 * Monster
+* Battle (excluding PvP)
+* Groups
+* XP
+* Drop
+* Skill bar
 
 ##W 1.0.5
 * Friendlist
