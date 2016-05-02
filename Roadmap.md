@@ -44,3 +44,4 @@
 ##W 1.0.7
 * Pet
 * Partner
+* Vehicles
