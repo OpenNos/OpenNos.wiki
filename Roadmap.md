@@ -27,14 +27,17 @@
 ##W 1.0.4
 * Skill
 * Monster
+* Vehicle system
 * Battle (excluding PvP)
 * Groups
 * XP
 * Drop
 * Skill bar
+* New inventory system
 
 ##W 1.0.5
 * Friendlist
+* Ranking
 * Family
 
 ##W 1.0.6
@@ -44,4 +47,3 @@
 ##W 1.0.7
 * Pet
 * Partner
-* Vehicles
