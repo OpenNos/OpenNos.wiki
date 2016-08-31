@@ -36,14 +36,16 @@
 * New inventory system
 
 ##W 1.0.5
-* Friendlist
-* Ranking
-* Family
-
-##W 1.0.6
-* Miniland
+* FriendList
+* Mini-land
 * Warehouse
-
-##W 1.0.7
+* Family
 * Pet
 * Partner
+
+##W 1.0.6
+* PvP
+* Unknow
+
+##W 1.0.7
+* Unknow
