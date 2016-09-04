@@ -45,7 +45,4 @@
 
 ##W 1.0.6
 * PvP
-* Unknow
-
-##W 1.0.7
-* Unknow
+* Unknown
