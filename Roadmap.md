@@ -36,13 +36,32 @@
 * New inventory system
 
 ##W 1.0.5
-* FriendList
-* Mini-land
-* Warehouse
-* Family
+* FriendList(Except Join Miniland, which comes later)
+* Family(All the basic stuff)
+
+##W 1.0.6
+* Miniland (only basic Implementation, no placable objects)
 * Pet
 * Partner
 
-##W 1.0.6
-* PvP
-* Unknown
+##W 1.0.7
+* Miniland Objects
+* Warehouse (Family and Private Warehouse)
+
+##W 1.0.8
+* Bazaar
+
+##W 1.0.9
+* Raids
+
+##W 1.0.10
+* Timespaces
+
+##W 1.0.11
+* Quest
+
+##W 1.0.12
+* PVP
+
+##W 1.0.13
+* Act4
