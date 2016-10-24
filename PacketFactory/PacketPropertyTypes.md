@@ -15,7 +15,7 @@ public bool IsSitting { get; set; }
 ```
  - List\<PacketBase>  
    - Serialization and Deserialization of sub-packet list to simple list of specified type: "equip 5 0 _**0.4903.5.0.0 2.340.0.0.0**_"  
-   - 0.4903.5.0.0 2.340.0.0.0 -> List<EquipSubPacket>
+   - 0.4903.5.0.0 2.340.0.0.0 -> List\<EquipSubPacket>
 ```csharp
 [PacketIndex(2)]
 public List<EquipSubPacket> EquipEntries { get; set; }
