@@ -24,7 +24,7 @@ public short YCoordinate { get; set; }
 
 ###ReturnPacket###
 Only possible with PacketBase Property, adds '#' to the header of packet and includes it in the output.  
-It's used for instance to create a receivable Dialog-Answer from the Client.
+It's used for instance to create a receivable Dialog-Answer from the Client.  
 Example: "#u_i^1^1^1^3".
 
 ```csharp 
