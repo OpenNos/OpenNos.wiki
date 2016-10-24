@@ -2,6 +2,14 @@
 PackedDefinition is serialization template class which derives from PacketBase.  
 PacketDefinition consists of:  
 
+###PacketHeader###
+The PacketHeader is always set as Attribute of the PacketDefinition, it is neccessary to unique identify the packet for triggering PacketHandler methods or serializing packets.
+
+```csharp 
+[PacketHeader("walk")]
+public class WalkPacket : PacketBase
+```
+
 ###PacketIndex###
 Indicates the index of the serialized Property in the string **excluding the PacketHeader**.  
 Example: WalkPacket "walk 22 10 1 2"  PacketIndex 0 is x (22), PacketIndex 1 is y (10).  
@@ -35,6 +43,14 @@ public stringMessage { get; set; }
 
 ###PacketBase###
 All this features are possible through the PacketDefintion which is a class deriving from PacketBase.
+
+This is the most complex Packet possible because it contains:
+- Generics
+- ReturnPacket
+- SerializeToEnd
+- PacketIndex
+- PacketHeader
+
 Example: 
 
 ```csharp
