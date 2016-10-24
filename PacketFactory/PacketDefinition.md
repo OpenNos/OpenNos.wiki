@@ -26,7 +26,7 @@ public short YCoordinate { get; set; }
 Property in PacketDefinition is one of the basics of our logic, as often we need to use lists of items and amount of them.
 
 
-###Nullable<T> (T?)###
+###Nullable\<T> (T?)###
 Means that sub-packet can equal to -1 and if it does its considered null.
 ```csharp
 [PacketIndex(17)]
@@ -40,7 +40,7 @@ public Nullable<byte> FairyMovement { get; set; }
 [PacketIndex(15)]
 public bool IsSitting { get; set; }
 ```
-###List<PacketBase>###
+###List\<PacketBase>###
    - Serialization and Deserialization of sub-packet list to simple list of specified type: "equip 5 0 _**0.4903.5.0.0 2.340.0.0.0**_"  
    - Example: "0.4903.5.0.0 2.340.0.0.0" -> List\<EquipSubPacket>
 ```csharp
