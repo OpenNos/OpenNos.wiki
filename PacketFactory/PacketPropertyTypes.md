@@ -7,7 +7,8 @@ Property in PacketDefinition is one of the basics of our logic, as often we need
 public Nullable<byte> FairyMovement { get; set; }
 ```
  - PacketBase  
-   - Serialization and Deserialization of sub-packets just by splitting it by space or '^' eg. "walk _**3 115 1 11**_" -> 3 -> short 115 -> short 1 -> short 11 -> short. PacketBase type is used with ReturnPackets 
+   - Serialization and Deserialization of sub-packets just by splitting it by space or '^'. PacketBase type is used with ReturnPackets .
+   - Example: "walk _**3 115 1 11**_" 4 values split by spaces.
 ```csharp
 [PacketIndex(15)]
 public bool IsSitting { get; set; }
