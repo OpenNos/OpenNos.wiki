@@ -28,7 +28,7 @@ public class EquipSubPacket : PacketBase
 }
 ```
  - List\<T>  
-   - Serialization and Deserialization of sub-packet list separated by spaces. Example: "equip 5 0 0.4903.5.0.0" -> "0.4903.5.0.0"
+   - Serialization and Deserialization of sub-packet list separated by spaces. Example: "in 1 ImACharacter - 1 80 116 0 2 1 0 3 0 _**-1.12.1.8.-1.-1.-1.-1.-1**_" -> List<int?>, if everything in list is -1 then List is null.
 ```csharp
 [PacketIndex(12)]
 public List<int?> Equipments { get; set; }
