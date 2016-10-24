@@ -1,13 +1,13 @@
-### [[☰|Home]] Home ###
-### [[☰|Architecture]] Architecture ###
+# [[☰|Home]] Home #
+### [[Architecture|Architecture]] ###
 * [[DAL|DAL]]  
 * [[DTO|DTO]]
 * [[Entity|Entity]]
 
-### [[☰|Multithreading]] Multithreading ###
-### [[☰|PacketFactory]] PacketFactory ###
+### [[Multithreading|Multithreading]] ###
+### [[PacketFactory|PacketFactory]] ###
 * [[PacketFactory|PacketFactory]]  
  * [[Basic PacketDefinition|PacketDefinition]]  
  * [[Extended PacketDefinition|ExtendedPacketDefinition]]  
 
-### [[☰|RoadMap]] Roadmap ###
+### [[RoadMap|Roadmap]] ###
