@@ -1,5 +1,5 @@
 
 ### [[☰|PacketFactory]] PacketFactory
 * [[PacketFactory|PacketFactory]]
- * [[PacketDefinition|PacketDefinition]]
- * [[PacketPropertyTypes|PacketPropertyTypes]]
+ * [[Basic PacketDefinition|PacketDefinition]]
+ * [[Extended PacketDefinition|ExtendedPacketDefinition]]
