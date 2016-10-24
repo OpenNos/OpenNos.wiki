@@ -7,13 +7,14 @@ Property in PacketDefinition is one of the basics of our logic, as often we need
 public Nullable<byte> FairyMovement { get; set; }
 ```
  - PacketBase  
-   - Serialization and Deserialization of sub-packets just by splitting it by space or '^' eg. "walk 1 2 3 4" -> "1 2 3 4" its used with ReturnPacket.  
+   - Serialization and Deserialization of sub-packets just by splitting it by space or '^' eg. "walk _**3 115 1 11**_" -> 3 -> short 115 -> short 1 -> short 11 -> short. PacketBase type is used with ReturnPackets 
 ```csharp
 [PacketIndex(15)]
 public bool IsSitting { get; set; }
 ```
  - List\<PacketBase>  
-   - Serialization and Deserialization of sub-packet list to simple list of specified type like: 1.2.3.4.5.6.7.8.9.10
+   - Serialization and Deserialization of sub-packet list to simple list of specified type: "equip 5 0 _**0.4903.5.0.0 2.340.0.0.0**_"  
+   - 0.4903.5.0.0 2.340.0.0.0 -> List<EquipSubPacket>
 ```csharp
 [PacketIndex(2)]
 public List<EquipSubPacket> EquipEntries { get; set; }
