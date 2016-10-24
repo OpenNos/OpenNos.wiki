@@ -22,6 +22,8 @@ public short XCoordinate { get; set; }
 public short YCoordinate { get; set; }
 ```
 
+###[[PacketPropertyTypes|PacketPropertyTypes]]###
+
 ###ReturnPacket###
 Only possible with PacketBase Property, adds '#' to the header of packet and includes it in the output.  
 It's used for instance to create a receivable Dialog-Answer from the Client.  
@@ -34,7 +36,9 @@ public UseSkillPacket UseSkillPacket{ get; set; }
 
 ###SerializeToEnd###
 From PacketIndex 0 will be serialized normally until the property which sets [SerializeToEnd](#SerializeToEnd) to true.  
-Example: "msg 1 1 1 1 This is a Message" PacketIndex(4, SerializeToEnd=true) would serialize "This is a Message", PacketIndex(4) would only serialize "This".
+Example: "msg 1 1 1 1 This is a Message"   
+PacketIndex(4, SerializeToEnd=true) would serialize "This is a Message",   
+PacketIndex(4) would only serialize "This".
 
 ```csharp 
 [PacketIndex(4, SerializeToEnd=true)]
