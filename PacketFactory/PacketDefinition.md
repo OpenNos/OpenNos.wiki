@@ -22,61 +22,44 @@ public short XCoordinate { get; set; }
 public short YCoordinate { get; set; }
 ```
 
-###[[PacketPropertyTypes|PacketPropertyTypes]]###
-
-###ReturnPacket###
-Only possible with PacketBase Property, adds '#' to the header of packet and includes it in the output.  
-It's used for instance to create a receivable Dialog-Answer from the Client.  
-Example: "#u_i^1^1^1^3".
-
-```csharp 
-[PacketIndex(0, IsReturnPacket=true)]
-public UseSkillPacket UseSkillPacket{ get; set; }
+###PacketPropertyType###
+Property in PacketDefinition is one of the basics of our logic, as often we need to use lists of items and amount of them.
+ - Nullable\<T> 
+  - Means that sub-packet can equal to -1 and if it does its considered null.
+```csharp
+[PacketIndex(17)]
+public Nullable<byte> FairyMovement { get; set; }
 ```
-
-###SerializeToEnd###
-From PacketIndex 0 will be serialized normally until the property which sets [SerializeToEnd](#SerializeToEnd) to true.  
-Example: "msg 1 1 1 1 This is a Message"   
-PacketIndex(4, SerializeToEnd=true) would serialize "This is a Message",   
-PacketIndex(4) would only serialize "This".
-
-```csharp 
-[PacketIndex(4, SerializeToEnd=true)]
-public stringMessage { get; set; }
+ - PacketBase  
+   - Serialization and Deserialization of sub-packets just by splitting it by space or '^'. PacketBase type is used with ReturnPackets .
+   - Example: "walk _**3 115 1 11**_" 4 values split by spaces.
+```csharp
+[PacketIndex(15)]
+public bool IsSitting { get; set; }
+```
+ - List\<PacketBase>  
+   - Serialization and Deserialization of sub-packet list to simple list of specified type: "equip 5 0 _**0.4903.5.0.0 2.340.0.0.0**_"  
+   - Example: "0.4903.5.0.0 2.340.0.0.0" -> List\<EquipSubPacket>
+```csharp
+[PacketIndex(2)]
+public List<EquipSubPacket> EquipEntries { get; set; }
+```
+where EquipSubPacket is:
+```csharp
+[PacketHeader("sub_equipment")]
+public class EquipSubPacket : PacketBase
+{
+// Properties
+}
+```
+ - List\<T>  
+   - Serialization and Deserialization of sub-packet list separated by spaces. Example: "in 1 ImACharacter - 1 80 116 0 2 1 0 3 0 _**-1.12.1.8.-1.-1.-1.-1.-1**_" -> List\<int?>, if everything in list is -1 then List is null.
+```csharp
+[PacketIndex(12)]
+public List<int?> Equipments { get; set; }
 ```
 
 ###PacketBase###
 All this features are possible through the PacketDefintion which is a class deriving from PacketBase.
 
-This is the most complex Packet possible because it contains:
-- Generics
-- ReturnPacket
-- SerializeToEnd
-- PacketIndex
-- PacketHeader
-
-Example: 
-
-```csharp
-namespace OpenNos.GameObject
-{
-    [PacketHeader("dlg")]
-    public class DialogPacket<TAnswerYesPacket, TAnswerNoPacket> : PacketBase
-        where TAnswerYesPacket : PacketBase
-        where TAnswerNoPacket : PacketBase
-    {
-
-        // ReturnPacket example
-        [PacketIndex(0, true)]
-        public TAnswerYesPacket AnswerYesReturnPacket { get; set; }
-
-        // ReturnPacket example
-        [PacketIndex(1, true)]
-        public TAnswerNoPacket AnswerNoReturnPacket { get; set; }
-
-        // SerializeToEnd example
-        [PacketIndex(2, SerializeToEnd = true)]
-        public string DialogText { get; set; }
-    }
-}
-```
+###[[Extended PacketDefinition|ExtendedPacketDefinition]]###
