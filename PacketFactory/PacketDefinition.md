@@ -14,17 +14,29 @@ public short XCoordinate { get; set; }
 public short YCoordinate { get; set; }
 ```
 
-##ReturnPacket##
+###ReturnPacket###
 Only possible with PacketBase Property, adds '#' to the header of packet and includes it in the output.  
+It's used for instance to create a receivable Dialog-Answer from the Client.
 Example: "#u_i^1^1^1^3".
 
-##'SerializeToEnd###
+```csharp 
+[PacketIndex(0, IsReturnPacket=true)]
+public UseSkillPacket UseSkillPacket{ get; set; }
+```
+
+###SerializeToEnd###
 From PacketIndex 0 will be serialized normally until the property which sets [SerializeToEnd](#SerializeToEnd) to true.  
 Example: "msg 1 1 1 1 This is a Message" PacketIndex(4, SerializeToEnd=true) would serialize "This is a Message", PacketIndex(4) would only serialize "This".
 
-#'#PacketBase##'
+```csharp 
+[PacketIndex(4, SerializeToEnd=true)]
+public stringMessage { get; set; }
+```
+
+###PacketBase###
 All this features are possible through the PacketDefintion which is a class deriving from PacketBase.
 Example: 
+
 ```csharp
 namespace OpenNos.GameObject
 {
