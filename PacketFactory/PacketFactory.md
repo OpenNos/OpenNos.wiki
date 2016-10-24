@@ -7,19 +7,22 @@ Example of usage:
   
 Deserialization/Serialization:
 
-    // some packet
-    string walkPacket = "walk 3 115 1 11";
-    // deserialization
-    WalkPacket DeserializedWalkPacket = PacketFactory.Deserialize<WalkPacket>(walkPacket);
-    // serialization
-    string serializedWalkPacket = PacketFactory.Serialize(DeserializedWalkPacket);
+```csharp
+// some packet
+string walkPacket = "walk 3 115 1 11";
+// deserialization
+WalkPacket DeserializedWalkPacket = PacketFactory.Deserialize<WalkPacket>(walkPacket);
+// serialization
+string serializedWalkPacket = PacketFactory.Serialize(DeserializedWalkPacket);
+```
 
 PacketFactory also has option to inject PacketDefinition directly to Handler implementation.  
 Injection:
-
-    public void Walk(WalkPacket packet)   
-    {   
-      //do something   
-      MovePacket movePacket = new MovePacket(x,y,..);   
-      Session.SendPacket(movePacket);   
-    }
+```csharp
+public void Walk(WalkPacket packet)   
+{   
+   //do something   
+   MovePacket movePacket = new MovePacket(x,y,..);   
+   Session.SendPacket(movePacket);   
+}
+```
