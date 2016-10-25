@@ -6,8 +6,8 @@
 
 ### [[Multithreading|Multithreading]] ###
 ### [[PacketFactory|PacketFactory]] ###
- * [[Basic PacketDefinition|PacketDefinition]]  
- * [[Extended PacketDefinition|ExtendedPacketDefinition]]  
+ * [[Basic Packet-Definition|PacketDefinition]]  
+ * [[Extended Packet-Definition|ExtendedPacketDefinition]]  
 
 ### [[Unit Testing|Unit Testing]]###
 ### [[RoadMap|Roadmap]] ###
