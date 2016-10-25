@@ -43,8 +43,9 @@ public CharacterOptionType CharacterOption { get; set; }
 
 ###PacketBase###
 - **(PacketBase without ReturnPacket ONLY WORKS ON SERIALIZATION)**
-   - Serialization and Deserialization of sub-packets just by splitting it by space or '^'. PacketBase can be used with the ReturnPackets flag which is defined in the ExtendedPacketDefinition.
-   - Example: "packetheader 1 2 3 4 _**3 115 1 11**_ -1 2 1", this is an example packet where the part _**3 115 1 11**_ is a PacketBase value on index 4.
+- Serialization and Deserialization of sub-packets just by splitting it by space or '^'. PacketBase can be used with the ReturnPackets flag which is defined in the ExtendedPacketDefinition.
+- Example: "packetheader 1 2 3 4 _**3 115 1 11**_ -1 2 1", this is an example packet where the part _**3 115 1 11**_ is a PacketBase value on index 4.
+
 ```csharp
 [PacketIndex(4)]
 public WalkPacket Walk { get; set; }
