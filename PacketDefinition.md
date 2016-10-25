@@ -25,12 +25,29 @@ public short YCoordinate { get; set; }
 ##PacketPropertyType##
 Property in PacketDefinition is one of the basics of our logic, as often we need to use lists of items and amount of them.
 
-
-###Nullable\<T> (T?)###
-Means that sub-packet can equal to -1 and if it does its considered null. So if a value in a packet can be -1, you Need to use a nullable type value.
+###Number Value (T)###
+Depending on the size of the value, we can use Byte, Short, Int32, Int64 as Property type for Packet-Definition. 
+Byte: 0-255 (NON NULLABLE)
+Byte?: -1-255 (NULLABLE)
 ```csharp
-[PacketIndex(17)]
-public Nullable<byte> FairyMovement { get; set; }
+[PacketIndex(3)]
+public byte Speed { get; set; }
+```
+
+###Number Value (T)###
+Depending on the size of the value, we can use Byte, Short, Int32, Int64 as Property type for Packet-Definition. 
+Byte: 0-255 (NON NULLABLE)
+Byte?: -1-255 (NULLABLE)
+```csharp
+[PacketIndex(3)]
+public byte Speed { get; set; }
+```
+
+###Enum###
+To specify of which type a Packet is, we use Enum. After defining it in the Domain project, we can simple use it. It must derive from a number type (byte, short, int). It will be serialized to it's number value and not to it's string value.
+```csharp
+[PacketIndex(1)]
+public CharacterOptionType CharacterOption { get; set; }
 ```
 
 ###PacketBase###
@@ -64,7 +81,7 @@ public class EquipSubPacket : PacketBase
 }
 ```
 ###List\<T>###
-   - Serialization and Deserialization of sub-packet list separated by spaces. Example: "in 1 ImACharacter - 1 80 116 0 2 1 0 3 0 _**-1.12.1.8.-1.-1.-1.-1.-1**_" -> List\<int?>, if everything in list is -1 then List is null.
+   - Serialization and Deserialization of sub-packet list separated by spaces. Example: "in 1 Character - 1 80 116 0 2 1 0 3 0 _**-1.12.1.8.-1.-1.-1.-1.-1**_" -> List\<short?>, if anything in the list can be -1 the generic list type must be a nullable.
 ```csharp
 [PacketIndex(12)]
 public List<short?> CharacterEquipment { get; set; }
