@@ -1,8 +1,8 @@
 #PacketFactory#
 Our implementation of PacketFactory is concept of easy and fast packet management, we wanted to avoid directly working on strings.  
-It allows us to Deserialize from [PacketDefiniton](Basic Packet-Definition) to a string and Serialize from a [PacketDefiniton](Basic Packet-Definition) to a String.   
+It allows us to Deserialize from [Basic Packet-Definition](PacketDefinition) to a string and Serialize from a [Basic Packet-Definition](PacketDefinition) to a String.   
 
-For custom usage of [PacketDefiniton](Basic Packet-Definition) see the [ExtendedPacketDefiniton](Extended Packet-Definition) page.
+For custom usage of [Basic Packet-Definition](PacketDefinition) see the [Extended Packet-Definition](ExtendedPacketDefiniton) page.
 
 PacketFactory should always be used through PacketDefinition and all primitive string operations should be avoided.  
 Example of usage:  
