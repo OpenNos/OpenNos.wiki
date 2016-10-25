@@ -34,15 +34,6 @@ Byte?: -1-255 (NULLABLE)
 public byte Speed { get; set; }
 ```
 
-###Number Value (T)###
-Depending on the size of the value, we can use Byte, Short, Int32, Int64 as Property type for Packet-Definition. 
-Byte: 0-255 (NON NULLABLE)
-Byte?: -1-255 (NULLABLE)
-```csharp
-[PacketIndex(3)]
-public byte Speed { get; set; }
-```
-
 ###Enum###
 To specify of which type a Packet is, we use Enum. After defining it in the Domain project, we can simple use it. It must derive from a number type (byte, short, int). It will be serialized to it's number value and not to it's string value.
 ```csharp
