@@ -39,6 +39,10 @@
 * FriendList(Except Join Miniland, which comes later)
 * Family(All the basic stuff)
 
+##W 1.0.5 R2
+* New Logging Mechanics
+* GM Tool
+
 ##W 1.0.6
 * Miniland (only basic Implementation, no placable objects)
 * Pet
