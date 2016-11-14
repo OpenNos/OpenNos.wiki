@@ -50,6 +50,7 @@
 
 ##W 1.0.7
 * Miniland Objects
+* Mini-Game
 * Warehouse (Family and Private Warehouse)
 
 ##W 1.0.8
