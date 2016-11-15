@@ -38,6 +38,7 @@
 ##W 1.0.5
 * FriendList(Except Join Miniland, which comes later)
 * Family(All the basic stuff)
+* BlackList
 
 ##W 1.0.5 R2
 * New Logging Mechanics
