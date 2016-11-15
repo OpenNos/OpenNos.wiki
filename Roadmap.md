@@ -57,6 +57,7 @@
 ##W 1.0.8
 * Bazaar
 * PvP
+* Shell
 
 ##W 1.0.9
 * Quest
