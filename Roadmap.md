@@ -55,18 +55,16 @@
 
 ##W 1.0.8
 * Bazaar
+* PvP
 
 ##W 1.0.9
-* Raids
+* Quest
 
 ##W 1.0.10
 * Timespaces
 
 ##W 1.0.11
-* Quest
+* Raid
 
 ##W 1.0.12
-* PVP
-
-##W 1.0.13
 * Act4
