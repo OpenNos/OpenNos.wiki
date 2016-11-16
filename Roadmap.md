@@ -77,3 +77,5 @@
 
 --------------------------
 Total Progress : 33% | Remaining : 67%
+
+/!\ Some milestone can be add in the future ! /!\
