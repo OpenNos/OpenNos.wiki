@@ -40,6 +40,7 @@
 * Family(All the basic stuff)
 * BlackList
 * Multi Channel - Server support
+
 ##W 1.0.5 R2 (Complete : 0%)
 * New Logging Mechanics
 * GM Tool
@@ -48,9 +49,6 @@
 * Miniland (only basic Implementation, no placable objects)
 * Pet
 * Partner
-
-##W 1.0.6 R2 (Complete : 0%)
-* Multi Channel/Server 
 
 ##W 1.0.7 (Complete : 0%)
 * Miniland Objects
