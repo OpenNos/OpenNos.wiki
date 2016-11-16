@@ -48,10 +48,7 @@
 ##W 1.0.6 (Complete : 0%)
 * Miniland (only basic Implementation, no placable objects)
 * Pet
-* Partner
-
-##W 1.0.6 R2 (Complete : 0%)
-* Multi Channel/Server 
+* Partner 
 
 ##W 1.0.7 (Complete : 0%)
 * Miniland Objects
