@@ -76,5 +76,4 @@
 * Act4
 
 --------------------------
-
-End
+Total Progress : 33% | Remaining : 67%
