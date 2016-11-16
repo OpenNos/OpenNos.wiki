@@ -59,7 +59,6 @@
 * PvP (Arena/Familly Arena...)
 * Icebreaker
 * Shell
-* Rainbow battle
 
 ##W 1.0.9 (Complete : 0%)
 * Quest
@@ -71,6 +70,7 @@
 ##W 1.0.11 (Complete : 0%)
 * Raid
 * Instant fight
+* Rainbow battle
 
 ##W 1.0.12 (Complete : 0%)
 * Act4
