@@ -56,7 +56,7 @@
 
 ##W 1.0.8 (Complete : 0%)
 * Bazaar
-* PvP
+* PvP (Arena/Familly Arena...)
 * Icebreaker
 * Shell
 * Rainbow battle
