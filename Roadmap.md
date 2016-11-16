@@ -78,9 +78,3 @@
 
 ##W 1.0.12 (Complete : 0%)
 * Act4
-* Master arena - PvP 3v3
-
---------------------------
-Total Progress : 35% | Remaining : 65%
-
-/!\ Some milestone can be add in the future ! /!\
