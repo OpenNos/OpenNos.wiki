@@ -39,7 +39,7 @@
 * FriendList(Except Join Miniland, which comes later)
 * Family(All the basic stuff)
 * BlackList
-
+* Multi Channel - Server support
 ##W 1.0.5 R2 (Complete : 0%)
 * New Logging Mechanics
 * GM Tool
