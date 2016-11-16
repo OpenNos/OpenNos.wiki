@@ -79,6 +79,6 @@
 * Act4
 
 --------------------------
-Total Progress : 38% | Remaining : 62%
+Total Progress : 35% | Remaining : 65%
 
 /!\ Some milestone can be add in the future ! /!\
