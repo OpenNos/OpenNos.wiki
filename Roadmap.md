@@ -77,5 +77,6 @@
 
 --------------------------
 Total Progress : 38% | Remaining : 62%
+[img]http://lecbna.org/progression/percent-38.png[/img]
 
 /!\ Some milestone can be add in the future ! /!\
