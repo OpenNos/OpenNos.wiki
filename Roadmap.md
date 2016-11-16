@@ -50,6 +50,9 @@
 * Pet
 * Partner
 
+##W 1.0.6 R2 (Complete : 0%)
+* Multi Channel/Server 
+
 ##W 1.0.7 (Complete : 0%)
 * Miniland Objects
 * Mini-Game
