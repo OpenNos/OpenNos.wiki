@@ -57,16 +57,20 @@
 ##W 1.0.8
 * Bazaar
 * PvP
+* Icebreaker
 * Shell
+* Rainbow battle
 
 ##W 1.0.9
 * Quest
 
 ##W 1.0.10
 * Timespaces
+* Land Of The Dead
 
 ##W 1.0.11
 * Raid
+* Instant fight
 
 ##W 1.0.12
 * Act4
