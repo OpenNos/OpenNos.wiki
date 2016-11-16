@@ -1,5 +1,5 @@
 ###Roadmap
-##L 1.0.1
+##L 1.0.1 (Complete : 100%)
 * Loginserver Architecture
 * Logging
 * Networking
@@ -7,24 +7,24 @@
 * Packet Factory / Management
 * Channel / Server Management
 
-##W 1.0.1
+##W 1.0.1 (Complete : 100%)
 * Account Management
 * Character Management
 * Keep Alive
 
-##W 1.0.2
+##W 1.0.2 (Complete : 100%)
 * Map
 * Movement
 * Grid-System (Blocking)
 
-##W 1.0.3
+##W 1.0.3 (Complete : 100%)
 * Item support
 * Inventory support
 * Equipment support
 * NPC support
 * Shop support
 
-##W 1.0.4
+##W 1.0.4 (Complete : 96%)
 * Skill
 * Monster
 * Vehicle system
@@ -35,42 +35,45 @@
 * Skill bar
 * New inventory system
 
-##W 1.0.5
+##W 1.0.5 (Complete : 0%)
 * FriendList(Except Join Miniland, which comes later)
 * Family(All the basic stuff)
 * BlackList
 
-##W 1.0.5 R2
+##W 1.0.5 R2 (Complete : 0%)
 * New Logging Mechanics
 * GM Tool
 
-##W 1.0.6
+##W 1.0.6 (Complete : 0%)
 * Miniland (only basic Implementation, no placable objects)
 * Pet
 * Partner
 
-##W 1.0.7
+##W 1.0.7 (Complete : 0%)
 * Miniland Objects
 * Mini-Game
 * Warehouse (Family and Private Warehouse)
 
-##W 1.0.8
+##W 1.0.8 (Complete : 0%)
 * Bazaar
 * PvP
 * Icebreaker
 * Shell
 * Rainbow battle
 
-##W 1.0.9
+##W 1.0.9 (Complete : 0%)
 * Quest
 
-##W 1.0.10
+##W 1.0.10 (Complete : 0%)
 * Timespaces
 * Land Of The Dead
 
-##W 1.0.11
+##W 1.0.11 (Complete : 0%)
 * Raid
 * Instant fight
 
-##W 1.0.12
+##W 1.0.12 (Complete : 0%)
 * Act4
+
+
+End
