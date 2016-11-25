@@ -75,4 +75,7 @@
 
 ##W 1.0.12
 * Act4
-* Shells
+* Shell 
+
+##W 1.0.13
+* Event management (Halloween, Christmas...)
