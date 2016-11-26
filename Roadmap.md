@@ -45,6 +45,8 @@
 * New Logging Mechanics
 * GM Tool
 * BCard/Buff System
+* Bazaar
+* Cleanup
 
 ##W 1.0.6
 * Miniland (only basic Implementation, no placable objects)
@@ -57,7 +59,6 @@
 * Warehouse (Family and Private Warehouse)
 
 ##W 1.0.8
-* Bazaar
 * PvP (Arena/Familly Arena...)
 * Icebreaker
 
