@@ -46,7 +46,7 @@
 * GM Tool
 * BCard/Buff System
 * Bazaar
-* Cleanup
+* General code optimalization and cleanup
 
 ##W 1.0.6
 * Miniland (only basic Implementation, no placable objects)
@@ -64,19 +64,21 @@
 
 ##W 1.0.9
 * Quest
+* Timespaces
 
 ##W 1.0.10
-* Timespaces
 * Land Of The Dead
-
-##W 1.0.11
 * Raid
 * Instant fight
+
+##W 1.0.11
 * Rainbow battle
+* Ice breaker
+* Arena of Master/Talent
 
 ##W 1.0.12
-* Act4
 * Shell 
+* Act4 (Raids and channel)
 
 ##W 1.0.13
 * Event management (Halloween, Christmas...)
