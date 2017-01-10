@@ -46,6 +46,7 @@
 * GM Tool
 * BCard/Buff System
 * Bazaar
+* New Used Item Effect System (Medal, Inventory, basket...)
 * General code optimalization and cleanup
 
 ##W 1.0.6
