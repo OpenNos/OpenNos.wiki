@@ -1,5 +1,5 @@
 ###Roadmap
-##L 1.0.1
+##L 1.0.1 (Core)
 * Loginserver Architecture
 * Logging
 * Networking
@@ -7,24 +7,24 @@
 * Packet Factory / Management
 * Channel / Server Management
 
-##W 1.0.1
+##W 1.0.1 (Core)
 * Account Management
 * Character Management
 * Keep Alive
 
-##W 1.0.2
+##W 1.0.2 (Map)
 * Map
 * Movement
 * Grid-System (Blocking)
 
-##W 1.0.3
+##W 1.0.3 (Inventory/Npc System)
 * Item support
 * Inventory support
 * Equipment support
 * NPC support
 * Shop support
 
-##W 1.0.4
+##W 1.0.4 (Monster/Battle System)
 * Skill
 * Monster
 * Vehicle system
@@ -35,51 +35,42 @@
 * Skill bar
 * New inventory system
 
-##W 1.0.5
+##W 1.0.5 (Social System)
 * FriendList(Except Join Miniland, which comes later)
 * Family(All the basic stuff)
 * BlackList
 * Multi Channel - Server support
-
-##W 1.0.5 R2
-* New Logging Mechanics
-* GM Tool
-* BCard/Buff System
 * Bazaar
 * New Used Item Effect System (Medal, Inventory, basket...)
-* General code optimalization and cleanup
 
-##W 1.0.6
-* Miniland (only basic Implementation, no placable objects)
+##W 1.0.6 (Core Upgrade)
+* New Logging Mechanics
+* General code optimalization and cleanup
+* GM Tool
+* BCard/Buff System
+* Pvp Basic Implementation
+* MapInstance (Land Of The Dead, Miniland)
+
+##W 1.0.7 (Miniland/WareHouse/Pet)
 * Pet
 * Partner 
-
-##W 1.0.7
 * Miniland Objects
 * Mini-Game
 * Warehouse (Family and Private Warehouse)
 
-##W 1.0.8
-* PvP (Arena/Familly Arena...)
-* Icebreaker
-
-##W 1.0.9
+##W 1.0.8 (Scripted System)
 * Quest
 * Timespaces
-
-##W 1.0.10
-* Land Of The Dead
 * Raid
 * Instant fight
+* Land Of The Dead
 
-##W 1.0.11
+##W 1.0.9 (Pvp - function)
+* Arena
+* Act4 + Shell
 * Rainbow battle
 * Ice breaker
 * Arena of Master/Talent
 
-##W 1.0.12
-* Shell 
-* Act4 (Raids and channel)
-
-##W 1.0.13
+##W 1.0.10 (Event management)
 * Event management (Halloween, Christmas...)
