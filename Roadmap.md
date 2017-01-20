@@ -49,7 +49,7 @@
 * GM Tool
 * BCard/Buff System
 * Pvp Basic Implementation
-* MapInstance (Land Of The Dead, Miniland)
+* MapInstance (Land Of The Dead, Miniland, Instant Battle)
 
 ##W 1.0.7 (Miniland/WareHouse/Pet)
 * Pet
@@ -62,8 +62,6 @@
 * Quest
 * Timespaces
 * Raid
-* Instant fight
-* Land Of The Dead
 
 ##W 1.0.9 (Pvp - function)
 * Arena
