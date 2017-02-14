@@ -46,7 +46,6 @@
 ##W 1.0.6 (Core Upgrade)
 * New Logging Mechanics
 * General code optimalization and cleanup
-* GM Tool
 * BCard/Buff System
 * Pvp Basic Implementation
 * MapInstance (Land Of The Dead, Miniland, Instant Battle)
