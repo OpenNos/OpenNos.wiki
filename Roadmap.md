@@ -1,5 +1,5 @@
-###Roadmap
-##L 1.0.1 (Core)
+### Roadmap
+## L 1.0.1 (Core)
 * Loginserver Architecture
 * Logging
 * Networking
