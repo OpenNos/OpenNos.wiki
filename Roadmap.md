@@ -71,5 +71,5 @@
 * Ice breaker
 * Arena of Master/Talent
 
-##W 1.0.10 (Event management)
+## W 1.0.10 (Event management)
 * Event management (Halloween, Christmas...)
