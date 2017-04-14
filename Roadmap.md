@@ -7,24 +7,24 @@
 * Packet Factory / Management
 * Channel / Server Management
 
-##W 1.0.1 (Core)
+## W 1.0.1 (Core)
 * Account Management
 * Character Management
 * Keep Alive
 
-##W 1.0.2 (Map)
+## W 1.0.2 (Map)
 * Map
 * Movement
 * Grid-System (Blocking)
 
-##W 1.0.3 (Inventory/Npc System)
+## W 1.0.3 (Inventory/Npc System)
 * Item support
 * Inventory support
 * Equipment support
 * NPC support
 * Shop support
 
-##W 1.0.4 (Monster/Battle System)
+## W 1.0.4 (Monster/Battle System)
 * Skill
 * Monster
 * Vehicle system
@@ -35,7 +35,7 @@
 * Skill bar
 * New inventory system
 
-##W 1.0.5 (Social System)
+## W 1.0.5 (Social System)
 * FriendList(Except Join Miniland, which comes later)
 * Family(All the basic stuff)
 * BlackList
@@ -43,26 +43,28 @@
 * Bazaar
 * New Used Item Effect System (Medal, Inventory, basket...)
 
-##W 1.0.6 (Core Upgrade)
+## W 1.0.6 (Core Upgrade)
+* Pvp Basic Implementation
 * New Logging Mechanics
 * General code optimalization and cleanup
-* BCard/Buff System
-* Pvp Basic Implementation
+* Basic pet/partner system
 * MapInstance (Land Of The Dead, Miniland, Instant Battle)
+* BCard/Buff System
 
-##W 1.0.7 (Miniland/WareHouse/Pet)
+## W 1.0.7 (Miniland/WareHouse/Pet)
 * Pet
 * Partner 
 * Miniland Objects
 * Mini-Game
 * Warehouse (Family and Private Warehouse)
 
-##W 1.0.8 (Scripted System)
+
+## W 1.0.8 (Scripted System)
 * Quest
 * Timespaces
 * Raid
 
-##W 1.0.9 (Pvp - function)
+## W 1.0.9 (Pvp - function)
 * Arena
 * Act4 + Shell
 * Rainbow battle
