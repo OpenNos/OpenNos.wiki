@@ -58,7 +58,6 @@
 * MapInstance (Land Of The Dead, Miniland, Instant Battle)
 * BCard/Buff System
 
-
 ## W 1.0.8 (Scripted System)
 * Quest
 * Timespaces
