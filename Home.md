@@ -1,6 +1,6 @@
-#Welcome to the OpenNos wiki!
+# Welcome to the OpenNos wiki!
 
-##Doing NosTale Emulation right!
+## Doing NosTale Emulation right!
 
 Contributions are followed by Coding Conventions
 based on CodeMaid, follow general C# Conventions for naming purposes.
