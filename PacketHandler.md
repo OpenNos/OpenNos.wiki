@@ -8,7 +8,7 @@ For instance:
 [Packet("Char_NEW")]
 public string CreateCharacter(string packet, int sessionId) { return String.Empty; }
 ```
-This Method will be triggered when a Packet with the Header "Char_NEW" receives. The given parameters will be passed to the Method.
+This Method will be triggered when a Packet with the Header "Char_NEW" is received. The given parameters will be passed to the Method.
 
 ### Instantiation
 
