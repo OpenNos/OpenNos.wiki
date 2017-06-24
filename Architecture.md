@@ -1,4 +1,4 @@
-##Architecture
+## Architecture
 
 The basic architecture of the Project is a 3 Layer Architecture Between the **PacketHandler** which actually handles the requests from the Client thru its Attribute Packet definition. This calls the specific **Logic** which passes data to the **DAL** or gets it from the **DAL**.
 
