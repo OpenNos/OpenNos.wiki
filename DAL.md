@@ -1,4 +1,4 @@
-##DAL - Data Access Layer
+## DAL - Data Access Layer
 
 The Data Access Layer handles all communications to the Database, in our case the Data Source is **Entity Framework** used with **MSSQL**.
 
