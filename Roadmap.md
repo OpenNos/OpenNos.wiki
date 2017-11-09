@@ -44,31 +44,27 @@
 * New Used Item Effect System (Medal, Inventory, basket...)
 
 ## W 1.0.6 (Miniland/WareHouse/Pet)
-* Pet
-* Partner 
+* Basic Pet/Partner System
 * Miniland Objects
 * Mini-Game
 * Warehouse (Family and Private Warehouse)
 
 ## W 1.0.7 (Core Upgrade)
-* Pvp Basic Implementation
-* New Logging Mechanics
 * General code optimalization and cleanup
-* Basic pet/partner system
-* MapInstance (Land Of The Dead, Miniland, Instant Battle)
-* BCard/Buff System
-
-## W 1.0.8 (Scripted System)
-* Quest
 * Timespaces
-* Raid
-
-## W 1.0.9 (Pvp - function)
 * Arena
+* Jewelry
 * Act4 + Shell
-* Rainbow battle
-* Ice breaker
-* Arena of Master/Talent
+* Arena of Master/Talent(base)
+* Raids
+* BCard/Buff System
+* Pvp
+* MapInstance
 
-## W 1.0.10 (Event management)
-* Event management (Halloween, Christmas...)
+## W 1.0.8 (Core Upgrade)
+* Rainbow battle
+* Quest
+* Full Arena of Master/Talent system
+* Ice breaker
+* Full Pet/Partner system
+* General code optimalization and cleanup
